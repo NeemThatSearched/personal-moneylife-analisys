@@ -1,0 +1,22 @@
+# Категории трат. Формат:  категория: слово|слово|слово
+# Слово ищется в описании операции из выписки (регистр не важен). Первое совпадение сверху побеждает.
+# Если какая-то трата попала в «прочее» — открой отчёт, посмотри её название в блоке «Что попало в прочее»
+# и допиши кусок этого названия в нужную строку. Потом запусти программу ещё раз.
+
+кофе: coffee|кофе|kofe|kofeyn|кофейн|drinkit|дринкит|cofix|starbucks|surf|шоколадниц|shokoladnic|one price|i-cup|double b|cofefest|даблби
+доставка еды: yandex\*eda|яндекс еда|eda\.yandex|delivery club|деливери|samokat|самокат|kuper|купер|sbermarket|сбермаркет
+маркетплейсы: wildberries|вайлдберриз|ozon|озон|market\.yandex|яндекс маркет|aliexpress|алиэкспресс|lamoda|ламода|megamarket|мегамаркет
+продукты: pyaterochka|пятерочка|пятёрочка|perekrestok|перекресток|перекрёсток|magnit|магнит|vkusvill|вкусвилл|vv_|lenta|лента|auchan|ашан|dixy|дикси|spar|okey|окей|metro c&c|lavka|лавка|azbuka|азбука|globus|глобус|verny|верный|fix price|krasnoe&beloe|красное&белое|бристоль|bristol|магазин|market|produkty|продукты
+кафе и рестораны: rest |restoran|ресторан|kafe|кафе|cafe|bar |pub|kfc|rostics|ростикс|burger|бургер|vkusno|вкусно|dodo|додо|teremok|теремок|sushi|суши|ramen|pizza|пицц|shaurma|шаурм|stolovaya|столовая|chaihona|чайхона|bistro|бистро|gril|шашлык
+такси: yandex\.go|yandex go|яндекс go|taxi|такси|uber|citymobil|ситимобил|maxim|максим
+транспорт: metro|метро|mosgortrans|мосгортранс|troika|тройка|transport|транспорт|ржд|rzd|tutu|aeroflot|аэрофлот|pobeda|победа|s7|avia|самокат whoosh|whoosh|urent|юрент
+подписки и связь: мтс|mts|beeline|билайн|megafon|мегафон|tele2|t2_|t2 |yota|yandex\.plus|яндекс плюс|kinopoisk|кинопоиск|ivi|okko|start\.ru|more\.tv|spotify|apple\.com|google|youtube|vk combo|vk музыка|boosty|t- bundle|t-bank\.t- |pro subscription
+игры: steam|playstation|psn|xbox|nintendo|epic games|playerok|funpay|gamerpay|plati|g2a|wargaming|lesta|riot
+одежда и обувь: zara|hm |h&m|uniqlo|gloria jeans|глория|befree|ostin|остин|lime|sportmaster|спортмастер|adidas|nike|reebok|bershka|pull&bear|love republic|обувь|shoes
+аптеки и здоровье: apteka|аптека|36,6|rigla|ригла|gorzdrav|горздрав|eapteka|клиника|clinic|медси|medsi|invitro|инвитро|helix|хеликс|стоматолог|dental|fitness|фитнес|sport club|спортклуб
+красота: barbershop|барбершоп|салон|salon|beauty|красот|zolotoe yabloko|золотое яблоко|letual|летуаль|rive gauche|рив гош
+развлечения: kino|кино|cinema|синема|karo|каро|formula kino|театр|theatre|концерт|ticket|билет|kassir|кассир|bowling|боулинг|квест|quest|музей|museum
+дом и техника: dns|днс|m\.video|мвидео|м\.видео|eldorado|эльдорадо|citilink|ситилинк|ikea|leroy|леруа|obi|hoff|хофф|fix price|фикс прайс|household
+табак: tabak|табак|smoking|vape|вейп|iqos|glo
+наличные: снятие наличных
+переводы людям: внешний перевод|перевод по номеру|по номеру телефона|система быстрых платежей|сбп|multitransfer|перевод клиенту|перевод на карту
